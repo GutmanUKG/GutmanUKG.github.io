@@ -260,6 +260,8 @@ strong { font-weight: 600; color: var(--ink); }
   font: 600 12px/18px var(--font-head); letter-spacing: .14em; text-transform: uppercase; color: var(--gold);
 }
 .result p { font-size: 16.5px; line-height: 1.65; color: var(--ink); }
+.result .dash-list { margin-top: 12px; }
+.result .dash-list li { color: var(--ink); }
 .result + p { margin-top: 24px; font-size: 15px; color: var(--muted); }
 
 .subgrid { margin-top: 48px; }
